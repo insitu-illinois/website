@@ -1,0 +1,22 @@
+{
+  "slug": "skopiora-xr-2026",
+  "draft": false,
+  "title": "Sepehr Vaez Afshar builds Skopiora XR for exploring museum artifacts",
+  "date": "2026-11-24",
+  "type": "press",
+  "body": "The School of Information Sciences featured Skopiora XR, a free, web-based app by Sepehr Vaez Afshar for exploring museum artifacts in augmented reality. It runs in a phone’s browser with no download and is designed around web accessibility standards. The workflow uses mobile photogrammetry so that museum staff and preservation practitioners can repeat it without specialized equipment.\n\nAn early version was presented at the Association for Preservation Technology International conference in October 2026. The app grew out of his dissertation research on how U.S. museums adopt extended reality, advised by Laura Shackelford.",
+  "externalLink": "https://ischool.illinois.edu/news-events/news/2026/11/skopiora-xr-will-allow-3d-exploration-museum-artifacts",
+  "relatedProject": "xr-us-museums",
+  "relatedPublication": null,
+  "people": [
+    "sepehr-vaez-afshar",
+    "laura-shackelford"
+  ],
+  "themes": [
+    "heritage-public-space"
+  ],
+  "image": {
+    "src": "/media/people/sepehr-vaez-afshar-university.jpg",
+    "alt": "Portrait of Sepehr Vaez Afshar"
+  }
+}

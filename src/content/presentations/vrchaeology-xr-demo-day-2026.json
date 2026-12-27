@@ -1,0 +1,16 @@
+{
+  "slug": "vrchaeology-xr-demo-day-2026",
+  "draft": false,
+  "title": "VRchaeology",
+  "type": "demo",
+  "date": "2026-12-01",
+  "venue": "XR Community Demo Day 2026, IMMERSE Center for Immersive Computing",
+  "location": "NCSA, Urbana, Illinois",
+  "presenters": [
+    "laura-shackelford"
+  ],
+  "project": "vrchaeology",
+  "themes": [],
+  "description": "Hands-on demo: excavate an archaeological site in VR. Development support by the stu/dio.",
+  "sourceUrl": "https://immerse.illinois.edu/community-demo/directory"
+}

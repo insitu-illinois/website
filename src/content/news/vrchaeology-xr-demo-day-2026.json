@@ -1,0 +1,18 @@
+{
+  "slug": "vrchaeology-xr-demo-day-2026",
+  "draft": false,
+  "title": "VRchaeology shown at the XR Community Demo Day 2026",
+  "date": "2026-12-01",
+  "type": "lab-life",
+  "body": "VRchaeology was one of the hands-on demos at the IMMERSE Center’s XR Community Demo Day at NCSA, where visitors could excavate an archaeological site in virtual reality. The demo was presented by Laura Shackelford with development support from the stu/dio.",
+  "externalLink": "https://immerse.illinois.edu/community-demo/vrchaeology",
+  "relatedProject": "vrchaeology",
+  "relatedPublication": null,
+  "people": [
+    "laura-shackelford"
+  ],
+  "themes": [
+    "situated-learning"
+  ],
+  "image": null
+}
